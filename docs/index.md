@@ -48,6 +48,7 @@ Every class, both stat pools (her stamina bars are bow/ranged where the class al
 - [Scribing](shared/scribing.md) — grimoires, the focus-script naming rule, and how to pick an affix that isn't a dead slot
 - [Farming](notes/farming.md) — gathering, chests, troves, surveys
 - [Thieving & Heists](notes/thieving.md) — the dedicated stealth loadout: sets, Legerdemain and Thieves Guild passives, and the whole Green CP tree
+- [Rumors](notes/rumors.md) — the no-marker quest system, the Season One roster, and all three Nowhere Vault chains
 - [Dynamic Encounters](notes/dynamic-encounters.md) — the three overland events, the Gem of Agility lottery, and the werewolf skill styles
 - [Patch Watch](notes/patch-watch.md) — what to re-verify when an update lands
 - [Glossary](glossary.md) — plain-language definitions for the jargon
