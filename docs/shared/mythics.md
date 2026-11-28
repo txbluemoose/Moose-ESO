@@ -80,7 +80,7 @@ The 2026 exception to "all mythics come from Antiquities." **Prowler's Talisman*
 | Gem | Where it comes from | Confidence |
 |---|---|---|
 | **Phynaster's Gem of Stealth** | The Thieves Guild quest line — the ***Racing into Nowhere*** quest | **Confirmed** — ArzyeL names this one explicitly |
-| **Gem of Agility** | **Dynamic Encounters** | Single-source |
+| **Gem of Agility** | **Dynamic Encounters** — a **random reward-chest drop**, not a count. [Full page](../notes/dynamic-encounters.md) | **Confirmed** — Hyperioxes names it, 2026-11-28 |
 | **Gem of Cunning** | The **Nowhere Vault** | Corroborated — and the Vault is open (U51) |
 | **Gem of Deception** | **Rumors** | ⚠️ Single-source for *this gem's name*. ArzyeL confirms Talisman gems drop from Rumors but doesn't say which |
 
