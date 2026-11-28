@@ -75,7 +75,19 @@ It is also the reason the "should I run a damage mythic instead" question always
 
 ### Prowler's Talisman — yours, but not for combat
 
-The 2026 exception to "all mythics come from Antiquities." **Prowler's Talisman** unlocks from the **first Thieves Guild quest of Season One**, and upgrades through **four gems** hidden in Season One content — Gem of Deception (Rumors), Gem of Agility (Dynamic Encounters), Gem of Stealth (the *Racing into Nowhere* quest), and Gem of Cunning (the Nowhere Vault). No leads, no scrying.
+The 2026 exception to "all mythics come from Antiquities." **Prowler's Talisman** unlocks from the **first Thieves Guild quest of Season One**, and upgrades through **four gems** hidden in Season One content. **No leads, no scrying** — don't go looking in the Antiquities journal for it.
+
+| Gem | Where it comes from | Confidence |
+|---|---|---|
+| **Phynaster's Gem of Stealth** | The Thieves Guild quest line — the ***Racing into Nowhere*** quest | **Confirmed** — ArzyeL names this one explicitly |
+| **Gem of Agility** | **Dynamic Encounters** | Single-source |
+| **Gem of Cunning** | The **Nowhere Vault** | Corroborated — and the Vault is open (U51) |
+| **Gem of Deception** | **Rumors** | ⚠️ Single-source for *this gem's name*. ArzyeL confirms Talisman gems drop from Rumors but doesn't say which |
+
+!!! tip "Finding a gem isn't the last step — you have to get it socketed"
+    **Take every gem to Mylen Dechery.** She's in the **Thieves Guild Den in Glenumbra** — the upper level of the **Daggerfall Outlaws Refuge** — and she only appears once you've finished **The Codex Caper**. Talk to her and pick the dialogue option to socket the gem into the Talisman. *(ArzyeL says Glenumbra, another source says the Daggerfall Outlaws Refuge; those are the same place — Daggerfall is in Glenumbra.)*
+
+    **Track what you've still got outstanding** with the achievement **"Walk in the Prowler's Boots"** — Journal → Achievements → **Recent Seasons** → General. That's the quickest way to see which of the four you're missing rather than guessing. ⚠️ *Achievement path reported by a single source; check the Journal.*
 
 What it does: **+5% Pickpocket success**; **Bracing while crouched turns you invisible for 10s, once every 45s** (out of PvP); and stacking stat buffs from combat — up to **1,900 Max Magicka and Stamina** at 10 stacks on critical damage, or up to **160 Health/Magicka/Stamina Recovery** at 10 stacks on non-critical damage. Fully upgraded those become **2,140** and **180**.
 
@@ -119,7 +131,7 @@ Slot, effect in plain language, and whether it earns a place in this household.
 
 | Mythic | Slot | What it does | Worth it for us? |
 |---|---|---|---|
-| **Prowler's Talisman** ⚠️ *slot — confirm in-game* | Necklace | +5% pickpocketing; invisibility on crouch-brace every 45s; stacking Max Mag/Stam on crits or stacking Recovery on non-crits. | **Yes — as a farming loadout.** Never in a combat build; it takes Pale Order's slot. |
+| **Prowler's Talisman** | Necklace | +5% pickpocketing; invisibility on crouch-brace every 45s; stacking Max Mag/Stam on crits or stacking Recovery on non-crits. | **Yes — as a farming loadout.** Never in a combat build; it takes Pale Order's slot. |
 | **Velothi Ur-Mage's Amulet** | Necklace | +1,650 Penetration, +15% damage to monsters, Minor Force — but **Light and Heavy Attack damage reduced by 99%**. | **No.** It's built for players who don't weave. You do weave, and your DK's whole sustain diagnosis runs through light attacks. |
 | **Torc of Tonal Constancy** | Necklace | +450 Recovery to one resource pool based on the state of the other. ⚠️ the exact trigger direction is muddled across sources — confirm on the tooltip. | **No.** A sustain band-aid, and it costs Pale Order to wear. Fix sustain with weaving and CP, not the mythic slot. |
 | **Pearls of Ehlnofey** | Necklace | When you cast a heal in combat with your main resource under 50%, gain Major Heroism (3 Ultimate per 1.5s). | **No.** A healer's ultimate battery. Neither player is a group healer. |

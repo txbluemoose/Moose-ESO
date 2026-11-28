@@ -139,7 +139,9 @@ This is the part worth knowing, because it's where the loadout stops being a lis
 **What they pay:** *"upgrading materials, like Gems for The Prowler's Talisman, Pardon Edicts, Wondrous Nowhere Keys that you can use to access the Nowhere Vault and other valuable items."* So Rumors feed both halves of this page — they're a **key source** *and* a **gem source**.
 
 !!! note "Two things not confirmed"
-    No source I could reach states a **daily or weekly cap** on Rumors, or whether individual Rumors are **repeatable**. Also: this repo credits the **Gem of Deception** specifically to Rumors, which comes from itemlevel.net — ArzyeL confirms *gems for the Talisman* drop from Rumors but doesn't name that one. The link is sound; the exact gem name is the less certain half.
+    No source I could reach states a **daily or weekly cap** on Rumors, or whether individual Rumors are **repeatable**. Also: this repo credits the **Gem of Deception** specifically to Rumors, which comes from itemlevel.net — ArzyeL confirms *gems for the Talisman* drop from Rumors but doesn't name that one. The link is sound; the exact gem name is the less certain half. **Re-checked 2026-11-28 — still only the one source for the name.** ArzyeL's page names only **Phynaster's Gem of Stealth**, and ESO Decoded's set page doesn't list the gems at all.
+
+    **Don't let ESO-Hub talk you out of this.** Its Prowler's Talisman page still tags both the Rumors and Nowhere Vault gems **"not yet available"** — which was true before **U51 (28 September 2026)** and isn't now. That's the staleness tell-tale in its purest form: a page that hasn't been revisited since the content shipped. ArzyeL has published full Rumor walkthroughs, which are what this page's three chains are built from. **Both gems are reachable.**
 
 ### The three Rumors inside the Nowhere Vault
 
