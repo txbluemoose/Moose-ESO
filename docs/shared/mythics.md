@@ -172,6 +172,18 @@ Slot, effect in plain language, and whether it earns a place in this household.
 
 ## Where the leads drop
 
+!!! warning "Rimmen safeboxes: the lead you'll pull there is for a mythic this page says skip"
+    Northern Elsweyr carries **two** mythic leads and they're worth wildly different amounts.
+
+    | In Northern Elsweyr | Lead | For | Verdict |
+    |---|---|---|---|
+    | **Rimmen safeboxes** (stealing) | **Dov-rha Sabaton Lames** — 1 of 5, with Guard, Heel, Poleyn and Toe Cap | **Dov-rha Sabatons** | **Skip.** Widely rated the weakest mythic in the game, and **U51 made its shockwave break Stealth and Invisibility**, killing the one niche it had |
+    | **Orcrest public dungeon** | — | **The Shadow Queen's Cowl** | **This is the one to want.** See-through-walls on guards and witnesses; the thieving mythic that overlaps Prowler's Talisman |
+
+    So if a Rimmen safebox run turns up a Sabaton lead, it's not a reason to start the set — but **the same trip through the zone can pick up the Cowl lead in Orcrest**, and that one is worth the detour.
+
+    **Note the dig site isn't local:** the Lames excavates in **High Isle and Amenos**, not Elsweyr. That's the usual pattern — see the line below.
+
 Everything below is the **lead source** — where the drop comes from. The **dig site** is often a different zone; the game tells you which once you scry. Anything marked ⚠️ is a gap I could not verify to a trusted source, not a claim.
 
 ### The ones you actually care about
@@ -217,7 +229,7 @@ Everything below is the **lead source** — where the drop comes from. The **dig
 |---|---|
 | **Mora's Whispers** | **Deadlands** — Watchers in the Atoll of Immolation · **Deadlands** — Watchlings in Oblivion Portals · **Reaper's March** — treasure chests in Vile Manse public dungeon · ⚠️ two leads unconfirmed. Note the item's power *also* scales with Shalidor's Library lorebooks — a second grind on top. |
 | **Sea-Serpent's Coil** | **High Isle** — giant clam nodes near water · **The Rift** — Frozen Ruins world boss · **anywhere** — Mages Guild daily quest coffer · **anywhere** — jewellery surveys · **High Isle** — Serpent Bog world boss |
-| **Dov-rha Sabatons** | **Lair of Maarselok** — last boss · **Sunspire** trial — dragons · **Northern Elsweyr** — safeboxes · **Moongrave Fane** — trash · **Southern Elsweyr** — Psijic Portals |
+| **Dov-rha Sabatons** | **Lair of Maarselok** — last boss · **Sunspire** trial — dragons · **Northern Elsweyr** — safeboxes (**Rimmen** is the city; *stealing*) · **Moongrave Fane** — trash · **Southern Elsweyr** — Psijic Portals |
 | **Lefthander's Aegis Belt** | **anywhere** — daily crafting writ coffers · **Summerset** — Abyssal Geysers · **High Isle/Amenos** — Mornard Falls world boss · **Summerset** — Lesser Sea Adders on the coast · ⚠️ fifth lead unconfirmed |
 | **Faun's Lark Cladding** | **Galen / High Isle** — wood nodes · **Galen / High Isle** — thieves troves and safeboxes · **High Isle** — Faun Falls world boss · **Rivenspire** — Obsidian Scar public dungeon bosses · ⚠️ fifth lead unconfirmed |
 | **Stormweaver's Cavort** | **Auridon** — Bloodroot, Toothmaul Gully public dungeon · ⚠️ remaining four leads unconfirmed. Digs in **Galen / Y'ffelon**. |
