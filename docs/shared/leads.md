@@ -1,6 +1,6 @@
-# Leads — where to find every one
+# Leads — where to find them
 
-### The same data as the mythics page, cut the way you need it when you're standing in a zone
+### Every **mythic** lead by zone, plus what the other ~95% of antiquities are for
 
 [Mythic Items](mythics.md) lists leads **by mythic** — right when you've picked a target and want the five places to go. This page is the **inverse**: pick a zone, see what's farmable there, and whether it's worth stopping for.
 
@@ -188,4 +188,40 @@ The complete index, skips included — so that when a lead drops you can tell wh
 
 ---
 
-*Generated from the lead tables in [Mythic Items](mythics.md) — same data, inverted, so the two stay in sync by construction rather than by hand. **The ⚠️ gaps carry over too:** several mythics have one or two leads this repo could never verify to a trusted source, so a zone that looks empty here may still hold a lead nobody has written down. The mythics page marks those per-mythic. **Lead source is not the dig site** — the game tells you where to dig once you scry, and it's often another zone entirely. **In-game beats this page.***
+## Non-mythic antiquities — the other ~95% of leads
+
+Everything above is **mythic** leads. They're a tiny fraction of the antiquities in the game: most leads give **furnishings, motif chapters, style pages, houses, mounts and pets**.
+
+!!! success "They're not a distraction from the mythic grind — they *are* the prerequisite"
+    Mythic fragments are **Master** difficulty, and you can't scry one until **Scrying 7**. The only way to get there is digging lower-tier antiquities. So the furnishing and motif leads you already chase **are** the mythic grind — you don't have to choose.
+
+### The tiers, and what gates each one
+
+| Tier | Colour | Scryable from |
+|---|---|---|
+| **Simple** | Green | Scrying **1** |
+| **Intermediate** | Blue | Scrying **3** |
+| **Advanced** | Purple | Scrying **5** |
+| **Master** | **Gold** | **Scrying 7** ← every mythic fragment lives here |
+| Ultimate | — | Scrying **10** |
+
+**Scrying and Excavation each cap at 10** and level at roughly the same rate, so they come up together. Gold leads give the most experience per dig, which means the grind gets faster exactly as you reach the tier you wanted.
+
+!!! tip "The engine for getting to 7: every new zone hands you free leads"
+    Reported as **three per zone** — one Simple, one Intermediate, one Advanced — just for arriving somewhere new. For a player who already roams for [gathering and chest routes](../notes/farming.md), that's levels for zero extra effort: pick them up as you pass through.
+
+    A common route for the early levels is to scry a green lead, dig the blue it yields, and repeat. ⚠️ *The specific zone most guides name for this (Artaeum) comes from sources over 1,000 days old — the method is sound, the "best zone" claim is stale. Don't plan a trip around it.*
+
+    **One thing that changes at Scrying 10:** Simple and Intermediate leads become as hard to scry as Advanced ones. The minigame stops getting easier as you level — it rescales.
+
+### Which non-mythic antiquities are actually worth digging
+
+**I can't give you a reliable list, and I'd rather say so than invent one.** There's no current community ranking I could find: the write-ups that do rank them are from 2022 and earlier, and the ones that hold value do so because of **guild-trader prices**, which move. Named repeatedly across those older sources — treat as leads to check, not recommendations — are the **Telvanni Alchemy Station**, the **Daedric Enchanting Station** pieces, and the **Druidic Provisioning Station**: crafting stations for a house, which is the category that tends to stay wanted.
+
+**For the full per-zone list**, Alcast's antiquities list is maintained and current, broken down by zone with rarity and source. There are several hundred entries — duplicating them here would be a stale copy within a patch, so this page deliberately points rather than mirrors.
+
+**The practical rule:** dig what's in front of you while you're under Scrying 7, because the levels are the point. Once you're at 7, leads become worth evaluating individually — and for the mythic ones, the table above already tells you which are worth the detour.
+
+---
+
+*The zone tables are generated from the lead tables in [Mythic Items](mythics.md) — same data, inverted, so the two stay in sync by construction rather than by hand. **The ⚠️ gaps carry over too:** several mythics have one or two leads this repo could never verify to a trusted source, so a zone that looks empty here may still hold a lead nobody has written down. The mythics page marks those per-mythic. **Lead source is not the dig site** — the game tells you where to dig once you scry, and it's often another zone entirely. **In-game beats this page.***
