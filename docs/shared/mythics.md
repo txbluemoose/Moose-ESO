@@ -15,6 +15,25 @@ You don't loot them and you can't craft them. Every mythic (with one 2026 except
 3. **Excavate** the dig site to pull out one **fragment**.
 4. **Five fragments = the item**, which drops straight into your inventory the moment the last one comes out of the ground.
 
+**The slot cost.** Wearing a mythic means wearing **one** monster-set piece instead of two, so the monster set's proc never fires and the helm becomes a pure stat line. That trade is worked out in full — with the numbers — in **[Gear Slot Math](gear-math.md)**. Short version: **solo, the mythic wins decisively; in a group, the 2-piece monster set wins.** Don't re-derive it here.
+
+---
+
+## Leads — the part that actually gates you
+
+Scrying and digging are minigames you'll beat. **Leads are the bottleneck**, so this is the part worth understanding before you commit an evening to farming one.
+
+A lead drops from **one specific activity in one specific zone** — a named world boss, a public-dungeon boss, ore nodes, safeboxes, fishing holes, a daily coffer. Each mythic needs **five different leads**, and they're almost never all in the same zone.
+
+!!! danger "Four ways to waste a farming session"
+    **1 — You can only hold one copy of a given lead at a time.** While an un-excavated lead sits in your journal, **another drop of that same lead is refused** — reportedly with a "no longer available" message. So farming a node you already have the lead for is **time spent for nothing**. Scry and dig what you have *before* you go back for more. ⚠️ *This comes from forum reports rather than a current patch note — and the same sources repeat the "leads expire in 30 days" line that U49 made wrong, so treat the detail as a caution to verify, not gospel. The safe habit is the same either way: dig before you re-farm.*
+
+    **2 — A greyed-out lead isn't a bug, it's the skill gate.** Mythic fragments are **Master difficulty**, the hardest scry tier. You need **Scrying level 7** and the **Antiquarian Insight IV** passive before the game will let you attempt one. You also need enough **Excavation** skill, and the right tools and passives, to survive the dig itself. Both lines level only by doing lower-tier antiquities, so the fix is grind, not gold.
+
+    **3 — The lead's zone is not the dig's zone.** The table below lists where the **lead drops**. The **dig site** is frequently somewhere else entirely — the Dov-rha Sabaton Lames drops in Northern Elsweyr and excavates in **High Isle and Amenos**. The game tells you where once you scry; don't go hunting locally.
+
+    **4 — Some leads are behind content you may not own.** A lead from an Elsweyr safebox or a Necrom dungeon needs that chapter. Check before building a route around one.
+
 !!! note "Leads expire — but far more slowly than the old 30-day rule, and mythic leads get the longest clocks"
     **Update 49 (March 2026) rescaled lead expiry by lead quality, and ESO+ doubles every tier:**
 
@@ -32,9 +51,10 @@ You don't loot them and you can't craft them. Every mythic (with one 2026 except
 
     The practical upshot is the opposite of the old advice: you can comfortably stockpile leads and dig them when you feel like it. Just check the timer in the Antiquities journal before you sit on a **white** lead for a month.
 
-**Skill requirements.** Mythic fragments are **Master difficulty** — the hardest scry tier. You need **Scrying level 7** and the **Antiquarian Insight IV** passive before the game will even let you attempt one, plus enough Excavation skill (and the right excavation tools/passives) to survive the dig. If a mythic lead is sitting in your journal greyed out, this is why. Both skill lines level purely by doing lower-tier antiquities, so the fix is grind, not gold.
+!!! tip "The habit that follows from all of this"
+    **Dig each fragment once, as soon as you can.** After the first successful excavation of a given lead, every future copy is permanent — so the clock and the one-at-a-time rule both stop mattering for that fragment forever. The pressure is entirely on your *first* run at each of the five, and none at all afterwards.
 
-**The slot cost.** Wearing a mythic means wearing **one** monster-set piece instead of two, so the monster set's proc never fires and the helm becomes a pure stat line. That trade is worked out in full — with the numbers — in **[Gear Slot Math](gear-math.md)**. Short version: **solo, the mythic wins decisively; in a group, the 2-piece monster set wins.** Don't re-derive it here.
+**Where to farm them:** the full lead-source table is further down — **[Where the leads drop](#where-the-leads-drop)**.
 
 ---
 
