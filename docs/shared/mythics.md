@@ -204,6 +204,8 @@ Slot, effect in plain language, and whether it earns a place in this household.
 
     **Note the dig site isn't local:** the Lames excavates in **High Isle and Amenos**, not Elsweyr. That's the usual pattern — see the line below.
 
+**Looking for a zone rather than a mythic?** [Leads by Zone](leads.md) is this same data inverted — pick where you are, see what drops there and whether it's worth stopping for.
+
 Everything below is the **lead source** — where the drop comes from. The **dig site** is often a different zone; the game tells you which once you scry. Anything marked ⚠️ is a gap I could not verify to a trusted source, not a claim.
 
 ### The ones you actually care about
