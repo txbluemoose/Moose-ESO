@@ -109,10 +109,15 @@ Note step 3 is the only **combat** step in the chain, and step 4 is the wing cro
 !!! warning "The Sinking Courtyard has two different sets of three things in it"
     This trips people up, so keep them separate:
 
-    - **Three Rain Totems** — the **Rumor** objective. **Their locations are random every time**, so there's no map to memorise and no guide can tell you where to walk; you sweep the room looking for them. **You must have Artist's Touch active to interact with them at all** — if you can't see or use them, you skipped the Lens. **Order doesn't matter**: hit all three and the **Brackish Fountain** activates, then interact with it for the **Carafe of Salt Water**.
-    - **Three crystals** — the **room** objective, nothing to do with the Rumor. You destroy them to be allowed to leave, and **they reform**, so move quickly between them.
+    - **Three Rain Totems** — the **Rumor** objective. They're **broken**, and Artist's Touch **repairs** them; without it you can't interact at all, so if you can't use one you skipped the Lens. **Their locations are random every run** — but you are not hunting blind: **a totem gets a green outline when you're near it**, and Hyperioxes maps every known spawn spot. **Order doesn't matter**: repair all three and the **Brackish Fountain** activates, then interact with it for the **Carafe of Salt Water**.
+    - **Three Storm Crystals — red, blue and yellow** — the **room** objective. **They don't exist until you touch the statue at the entrance**, which is what spawns all three; Urli's tip for the room is to *"follow the riddle of the statue and don't fall into the sand"*. Destroy all three to be allowed to leave. **They respawn if you're slow**, so move fast between them — it's a dexterity-and-speed room, not a fight.
+
+    ⚠️ *One forum report says some totem spawn points only become reachable **after** the crystals are destroyed. **Hyperioxes doesn't mention it**, so it's unconfirmed — but if a totem looks unreachable, clearing the crystals first is the cheap thing to try.*
 
     **And the room's hazard: don't linger on the sand.** Stand on it too long and you're **teleported back to the entrance** — which on a room you're sweeping for randomly-placed totems is the real time cost.
+
+    !!! question ""Murky" and "bright" crystals?"
+        **No source uses those words.** The crystals here are **red, blue and yellow Storm Crystals**. "Murky" in this Vault is a *room* — the **Murky Grotto**, in the **Arcanum** wing, which has the Toxic Bud trial and no crystals at all. If you're seeing murky/bright states in-game, that's first-hand and beats every source here — say so and it goes on the page.
 
     *The fountain's position in the room isn't stated in any source I could reach, and neither is how the Sinking Courtyard is reached — it's one of the Cursed Castle wing's four rooms (Gallery of Curios, Sinking Courtyard, Haunted Undercroft, Prison of the Unrepentant), but no source gives the path or says whether the room is randomly rolled.*
 
