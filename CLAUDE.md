@@ -62,6 +62,7 @@ Follow these when editing or adding guides.
 
     The rule that follows: **remaining passives outrank every "swap option" row**, because a passive is always on while a fifth slottable is inert, re-slotting is free out of combat, and a full respec is only 3,000 gold. Don't add swap-option rows above passives, and don't imply a table is exhaustive. Values verified 2026-09-26 vs esodecoded.com datamined star pages.
 9. **Adding a page = update the home page too.** Every new guide must be linked from `docs/index.md` (the landing page) *and* the `mkdocs.yml` nav. CI enforces the home-page link (`scripts/check_index_links.py`) — the build fails if any docs page isn't on the home page, so it can't silently go stale.
+10. **Every page opens with a `**Jump to:**` bar linking its `##` sections** (added 2026-12-30, at his request). **Adding or renaming a section means updating that page's bar** — nothing enforces it, and a stale bar silently omits the new section or scrolls nowhere. The slugs are python-markdown's `markdown.extensions.toc.slugify(text, '-')`, which is what mkdocs uses; **don't hand-write an anchor, generate it and then grep the built HTML for `id="..."` to confirm it resolves.** `docs/index.md` and `shared/companions.md` are deliberately exempt — the first is pure navigation, the second keeps a bar that links its eight companion builds instead.
 
 ## Publishing — push straight to main
 

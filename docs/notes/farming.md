@@ -2,13 +2,25 @@
 
 Non-combat loadout notes. Combat build barely matters here; CP and passives do the work.
 
-**Jump to:** [Green CP (the whole build)](#green-cp-the-whole-build) · [Passives to buy](#passives-to-buy) · [Gear](#gear) · [Companions by farming type](#companions-by-farming-type) · [Addons (PC only)](#addons-pc-only) · [Route tips](#route-tips)
+**Jump to:** [Green CP (the whole build)](#green-cp-the-whole-build) · [Passives to buy](#passives-to-buy) · [Gear](#gear) · [Companions by farming type](#companions-by-farming-type) · [Addons (PC only)](#addons-pc-only) · [Your routes now pay toward a mythic](#your-routes-now-pay-toward-a-mythic) · [Route tips](#route-tips)
 
 ## Green CP (the whole build)
 
-**Slot:** Treasure Hunter • Master Gatherer • Steed's Blessing • Plentiful Harvest
+!!! danger "Corrected 2026-12-31 — this page had three of these in the wrong column"
+    The old version told you to **slot Treasure Hunter and Plentiful Harvest** (both are **passives** — you can't slot them) and to buy **War Mount** as a passive (it's **slottable**). Following it left **two of your four slots empty** while you thought they were working. Checked against ESO Decoded's datamined Craft tree, 2026-12-31. The [Thieving page](thieving.md) was built later with this same check and is correct.
 
-**Buy (passive, no slot needed):** Rationer • Liquid Efficiency • Fortune's Favor • Gilded Fingers • Meticulous Disassembly • War Mount
+**Slot these — 4 slots, and only slottable stars can go in them:**
+
+| Star | Pts | What it does |
+|---|---|---|
+| **Master Gatherer** | 75 | **−50% harvest time.** The one that changes how a route feels |
+| **Steed's Blessing** | 50 | **+20% out-of-combat movement speed** — the whole session's pace |
+| **War Mount** | 75 | Removes **all mount Stamina cost** out of combat — permanent sprint between nodes |
+| **4th slot — your call** | | **Gifted Rider** (50) for **+10% mount speed** on long routes, or **Reel Technique** (50) if you're fishing, or **Sustaining Shadows** (50) if the trip is really a thieving run |
+
+**Buy these — always on, no slot needed:** Treasure Hunter (chest quality) • Plentiful Harvest (double yield chance) • Fortune's Favor (chest/safebox gold) • Gilded Fingers (gold gained) • Rationer (food duration) • Liquid Efficiency (potion save chance) • Meticulous Disassembly (refining yield)
+
+*The two best stars on this page — Treasure Hunter and Plentiful Harvest — are passives, so they cost you nothing but points. That's the good news in the correction.*
 
 ## Passives to buy
 
@@ -20,7 +32,7 @@ Non-combat loadout notes. Combat build barely matters here; CP and passives do t
 
 - **Night's Silence** (crafted) — removes the sneak movement-speed penalty. The core thief piece.
 - **Night Mother's Embrace** (crafted) — reduced detection radius and sneak cost
-- **Prowler's Talisman** (mythic) — 5% pickpocket, crouch-invisibility once per 45s. The husband owns it, partially shard-upgraded. Not for combat (competes with Pale Order).
+- **Prowler's Talisman** (mythic) — 5% pickpocket, crouch-invisibility once per 45s. You own it, **partially upgraded — four *gems*, not shards**; where each comes from and who sockets them is on [Mythic Items](../shared/mythics.md#prowlers-talisman-yours-but-not-for-combat). Not for combat (competes with Pale Order).
 - **Ring of the Wild Hunt** if owned — out-of-combat movement speed
 
 Medium armor is the stealth weight (sneak cost and stealth movement passives).
@@ -49,8 +61,27 @@ Limitation: the addon API exposes harvest-node respawn state but **not container
 
 Console has none of this — green CP stars and Keen Eye passives are the whole toolkit.
 
+## Your routes now pay toward a mythic
+
+**Added 2026-12-31 — this page predated Season One and never mentioned it.**
+
+Since U51 the chest, trove and delve runs you already do drop **Wondrous Nowhere Keys**, which open the **Nowhere Vault** — and the Vault holds the **Gem of Cunning**, one of the four Prowler's Talisman upgrades. Key sources are almost exactly this page's routine: **heists, thieves troves, delves, world bosses, treasure chests, favors, dynamic encounters, rumors and solo dungeons.** Keys are tradeable, so spares sell.
+
+| If you're doing | It also pays into | See |
+|---|---|---|
+| Chest and trove routes | Nowhere Keys → the Vault → **Gem of Cunning** | [Thieving](thieving.md) |
+| Anything overland on a timer | **Gem of Agility** (a random chest drop) + keys + the daily werewolf style currencies | [Dynamic Encounters](dynamic-encounters.md) |
+| Poking at clues with no quest marker | **Gem of Deception** + 5 keys per Rumor | [Rumors](rumors.md) |
+| **Harvesting nodes, safeboxes, chests and fishing holes** | **Mythic antiquity leads** — several drop from exactly these | [Leads by Zone](../shared/leads.md) |
+
+**The lead one is worth a sentence.** Ore nodes, safeboxes, treasure chests and fishing holes are all mythic-lead sources, so a gathering route is already a lead route — and non-mythic antiquities are the only way to **Scrying 7**, which is what gates mythic digs in the first place. You don't have to choose between farming and digging.
+
 ## Route tips
 
 - Do all of a zone's treasure and survey maps in one trip
 - Thieves troves respawn on a per-player timer; rotate 3–4 known spots rather than camping one
 - For chest runs in unfamiliar zones, HarvestMap's Farming Tour routes around impassable terrain (the cliff-top chest problem)
+
+---
+
+*Green CP star names, point costs and the slottable/passive split verified **2026-12-31** against [ESO Decoded's datamined Craft tree](https://esodecoded.com/champion-points/craft) — that check is what caught the three mis-filed stars above. Companion perks are from the June 2026 ArzyeL pass recorded on [Companions](../shared/companions.md); the Legerdemain / Thieves Guild passive split was corrected 2026-10-29 against eso-skillbook and is detailed on [Thieving](thieving.md). Season One key and gem sources added 2026-12-31. Live patch is **Update 51**; U52 is on PTS for 19 January 2027 and nothing here is affected by it yet — see [Patch Watch](patch-watch.md). **In-game beats this page**, and CP values move with balance patches, so confirm stage values on your own character.*
