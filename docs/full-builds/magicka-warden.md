@@ -8,6 +8,8 @@
 
 > **Confidence key:** Skill names and morph sources are verified against current U50 tooltips (ESO-Hub / UESP / Alcast). The Solo PvE bars are **household-constructed** from the Stamina Warden chassis, not lifted from a published build — check them against the live Hyperioxes Magicka Warden solo build linked above. Group and PvP sections are directional. In-game tooltips beat every source, including this file.
 
+**Jump to:** [Class Mastery (pick 2 — stay pure class)](#0-class-mastery-pick-2-stay-pure-class) · [SOLO PvE](#1-solo-pve-skills) · [GEAR](#2-gear) · [GROUP CONTENT (dungeons/trials)](#3-group-content-dungeonstrials-adaptation-notes) · [PvP (Cyrodiil & Battlegrounds)](#4-pvp-cyrodiil-battlegrounds) · [Skill line passives](#skill-line-passives-buy-these-with-skill-points) · [Champion Points](#5-champion-points-spend-order-1200-1800) · [SHOPPING LIST (in priority order)](#6-shopping-list-in-priority-order) · [COMPANION](#companion)
+
 ---
 
 ## 0. Class Mastery (pick 2 — stay pure class)

@@ -5,6 +5,8 @@
 **Verified against:** the Hyperioxes One-Bar Magicka Templar Solo build — note that page is written for **Update 49**, not U50. Its tested claims stand and are worth keeping: soloed vet HM Falkreath Hold, vet Castle Thorn and vet HM Cradle of Shadows, at **41.2k with Ring of the Pale Order** (47k with Oakensoul). **The Class Mastery section below is ours, layered on top** — Class Mastery shipped in U50, after that page was written, so none of it comes from the source. Skill morphs cross-checked vs ESO-Hub / UESP U50 tooltips.
 **Playstyle:** Point the spear-cone at things and hold the button. **Puncturing Sweep heals her for 25% of the damage it does**, so attacking *is* healing — this is the most forgiving one-bar in the household. Staff-friendly (she likes staves), no scribing needed, no bar swapping.
 
+**Jump to:** [Skills](#skills-one-bar-lightning-or-inferno-staff) · [How to play it](#how-to-play-it) · [Gear](#gear) · [Skill Line Passives](#skill-line-passives-buy-these-with-skill-points) · [Champion Points](#champion-points-spend-order-to-cp-1600) · [Notes](#notes) · [COMPANION](#companion)
+
 ---
 
 ## Skills — One Bar (Lightning or Inferno Staff)

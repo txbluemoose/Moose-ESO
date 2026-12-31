@@ -14,6 +14,8 @@ Everything here is generated from the guides themselves, so it can't drift: chan
 <script src="../assets/planner-data.js"></script>
 <script src="../assets/planner.js"></script>
 
+**Jump to:** [How the set maths works](#how-the-set-maths-works) · [Syncing to another device](#syncing-to-another-device)
+
 ---
 
 ## How the set maths works

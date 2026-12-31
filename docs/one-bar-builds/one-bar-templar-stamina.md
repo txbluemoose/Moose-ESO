@@ -7,6 +7,8 @@
 
 > **Note on the spammable's heal:** Biting Jabs grants **Major Brutality** — +20% Weapon and Spell Damage for 10 seconds, verified against ESO-Hub / Fextralife, so treat it as settled — plus Minor Berserk *(the Minor Berserk half is the one worth confirming in-game)*. What it does **not** do is lifesteal. The healing on this bar is *layered* (Ritual tile, Honor the Dead, Bastion of Light, Radiant Glory execute, Pale Order). If she wants the spammable *itself* to heal, the one-button swap is **Puncturing Sweep** (same base skill) — it heals 25% of the damage it does, trading the weapon/spell-damage buff for raw lifesteal. For her survivability-first profile that swap is completely legitimate; the Jabs version below just parses a little higher.
 
+**Jump to:** [Skills](#skills-one-bar-dual-wield) · [How to play it](#how-to-play-it) · [Gear](#gear) · [Skill Line Passives](#skill-line-passives-buy-these-with-skill-points) · [Champion Points](#champion-points-spend-order-to-cp-1600) · [Notes](#notes) · [COMPANION](#companion)
+
 ---
 
 ## Skills — One Bar (Dual Wield)

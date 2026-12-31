@@ -5,6 +5,8 @@
 **Verified against:** The Tank Club's *Accolade* Dragonknight Hybrid Tank Build (2026), transcribed from the author's own video walkthrough on 2026-09-14. Skill lines and set bonuses cross-checked against ESO-Hub/UESP (U50). This is **his** build, reproduced — not a household construction. Items marked ⚠️ are where the transcript was ambiguous and need confirming in-game.
 **Playstyle:** One bar, Sword & Board, no bar swapping. Taunt, debuff, chain things in, and do genuinely respectable damage while being very hard to kill.
 
+**Jump to:** [What this is](#what-this-is-and-what-it-isnt) · [Skills](#skills-one-bar-sword-board) · [How to play it](#how-to-play-it) · [Gear](#gear) · [Before you build this](#before-you-build-this-household-notes) · [Tuning it for us](#tuning-it-for-us) · [Skill Line Passives](#skill-line-passives-buy-these-with-skill-points) · [Champion Points](#champion-points)
+
 ---
 
 ## What this is — and what it isn't

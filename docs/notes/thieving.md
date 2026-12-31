@@ -8,6 +8,8 @@ The reason it's worth building now: the **[Nowhere Vault](../shared/mythics.md#p
 !!! warning "One mythic at a time"
     ESO lets you equip **one** mythic, so **Prowler's Talisman and The Shadow Queen's Cowl compete** even though they sit in different slots. The ruling from [Mythic Items](../shared/mythics.md) stands: the **Cowl is stronger for pure heist work** (see guards and witnesses through walls while crouched, pickpocketing a witness stuns them, big detection reduction), the **Talisman is free, already half-upgraded, and gives crouch-invisibility**. Finish the Talisman first because it's nearly done; dig the Cowl only if the thieving bug bites harder.
 
+**Jump to:** [The loadout](#the-loadout) · [Skill lines and passives](#skill-lines-and-passives-buy-all-of-these) · [Champion Points](#champion-points-green-craft) · [How the stacks actually add up](#how-the-stacks-actually-add-up) · [What to spend the loadout on](#what-to-spend-the-loadout-on) · [Rumors](#rumors) · [Bounty and Heat](#bounty-and-heat-the-two-meters-people-confuse) · [Addons (PC)](#addons-pc)
+
 ## The loadout
 
 Two crafted/overland sets and a mythic. Nothing here needs a trial, a dungeon or a trader.

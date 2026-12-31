@@ -7,6 +7,8 @@
 
 > **Why bow, not pets:** she dislikes melee and likes staying at range, and a bow does that best. Pets (Volatile Familiar) cost Magicka, which a stamina build barely has, so they're weak here — the pet version of her Sorc is the *magicka* sheet on purpose. If she misses having a pet, there's a swap in the Notes.
 
+**Jump to:** [Skills](#skills-one-bar-bow) · [How to play it](#how-to-play-it) · [Gear](#gear) · [Skill Line Passives](#skill-line-passives-buy-these-with-skill-points) · [Champion Points](#champion-points-spend-order-to-cp-1600) · [Notes](#notes) · [COMPANION](#companion)
+
 ---
 
 ## Skills — One Bar (Bow)

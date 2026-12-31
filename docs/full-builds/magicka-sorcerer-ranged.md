@@ -3,6 +3,8 @@
 
 The ranged setup for the Mag Sorc. It's only **−1.2%** behind the melee (dual-dagger) build — the smallest weapon penalty of any of these builds — so double lightning staves is a completely legitimate way to play if you'd rather stay at range. **Skills, rotation, Class Mastery, Trials, PvP, and the CP roadmap are otherwise identical to the [Melee Mag Sorc guide](magicka-sorcerer.md).**
 
+**Jump to:** [What changes vs the Melee guide](#what-changes-vs-the-melee-guide) · [Gear](#gear) · [Everything else → see the Melee guide](#everything-else-see-the-melee-guide)
+
 ## What changes vs the [Melee guide](magicka-sorcerer.md)
 
 1. **Front bar → Lightning Staff** (ranged) instead of dual daggers. Two small skill/mastery swaps come with it:

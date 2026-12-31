@@ -8,6 +8,8 @@
 
 Werewolf isn't a class — it's a transformation she slots on any character. She builds normally, puts the transformation ultimate on a bar, and presses it to turn into a beast with its own skill bar. With the **Pack Leader** morph it's about as easy and hard-to-die as ESO gets: two wolves fight on their own, she takes less damage, and one button heals her a ton.
 
+**Jump to:** [Morph: Pack Leader](#morph-pack-leader) · [The werewolf form bar](#the-werewolf-form-bar) · [How to play it](#how-to-play-it) · [Staying a werewolf](#staying-a-werewolf-it-costs-ultimate-now) · [Passives](#passives-buy-all-of-them) · [Gear](#gear-easy-all-craftablecheap) · [Champion Points](#champion-points-spend-order-to-1600) · [Turning each other into werewolves](#turning-each-other-into-werewolves) · [Companion](#companion)
+
 ## Morph: Pack Leader
 
 Both morphs are of **Werewolf Transformation** (*World → Werewolf*). She takes **Pack Leader**:

@@ -8,6 +8,8 @@
 
 > **Confidence key:** The Solo PvE section is verified against the current U50 Hyperioxes solo StamCro. The Class Mastery picks are the U50 system — the passive *names* are verified against Alcast/ESO-Hub, but confirm the exact numbers and that both slot together on your bar in-game. The Group and PvP sections are directional adaptations — verify bars against the live source before a progression run. Skill names are current as of Update 50. **Necromancer has *not* been reworked** — U50 shipped Class Mastery, the Werewolf overhaul, Challenge Difficulty and PvP Veterancy, and the class-refresh order runs DK → Warden → Sorcerer → Templar → Nightblade → Necromancer → Arcanist, of which only the DK has happened. The corpse system is the one you already know; trust in-game tooltips over any guide regardless.
 
+**Jump to:** [Class Mastery (pick 2 — stay pure class)](#0-class-mastery-pick-2-stay-pure-class) · [SOLO PvE](#1-solo-pve-skills-delves-world-bosses-vet-dungeon-soloing-arenas) · [GEAR](#2-gear-solo) · [GROUP CONTENT](#3-group-content-adaptation-notes) · [PvP (Cyrodiil & Battlegrounds)](#4-pvp-cyrodiil-battlegrounds-directional) · [Skill Line Passives](#skill-line-passives-buy-these-with-skill-points) · [Champion Points](#5-champion-points-spend-order-1200-1800) · [SHOPPING LIST (in priority order)](#6-shopping-list-in-priority-order) · [COMPANION](#companion)
+
 ---
 
 ## 0. Class Mastery (pick 2 — stay pure class)

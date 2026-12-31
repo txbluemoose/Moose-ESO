@@ -4,6 +4,8 @@
 
 **You're here for the Gem of Agility** — the third of four [Prowler's Talisman](../shared/mythics.md#prowlers-talisman-yours-but-not-for-combat) upgrades. Read the drop-rate warning below before you plan an evening around it.
 
+**Jump to:** [What they are](#what-they-are) · [The three encounters](#the-three-encounters) · [The Gem of Agility](#the-gem-of-agility-read-this-before-you-grind) · [What else drops, that this household actually wants](#what-else-drops-that-this-household-actually-wants) · [A route](#a-route)
+
 ---
 
 ## What they are

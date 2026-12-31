@@ -7,6 +7,8 @@
 
 > **Nothing on this bar is scribed.** She doesn't scribe, and she doesn't need to — every skill here comes straight off her class lines or the staff.
 
+**Jump to:** [Skills](#skills-one-bar-ice-staff) · [How to play it](#how-to-play-it) · [Gear](#gear) · [Skill Line Passives](#skill-line-passives-buy-these-with-skill-points) · [Champion Points](#champion-points-spend-order-to-cp-1600) · [Notes](#notes) · [COMPANION](#companion)
+
 ---
 
 ## Skills — One Bar (Ice Staff)

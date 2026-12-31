@@ -5,6 +5,8 @@
 **Weapon:** Lightning Staff (or Inferno) — NOT Ice on the front bar
 **Playstyle:** One bar, no bar swapping, no rotation memorization. Keep 4 things ticking, breathe fire, press the dragon button when it glows.
 
+**Jump to:** [Skills](#skills) · [Gear](#gear) · [Skill Line Passives](#skill-line-passives-buy-these-with-skill-points) · [Champion Points](#champion-points-spend-order-to-cp-1600) · [Duo Notes](#duo-notes) · [COMPANION](#companion)
+
 ---
 
 ## Skills

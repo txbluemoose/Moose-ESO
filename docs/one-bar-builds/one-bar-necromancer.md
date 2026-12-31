@@ -5,6 +5,8 @@
 **Verified against:** this bar is **ours**. There is no one-bar Necromancer solo build on Hyperioxes. The "Solo Magicka Corpseburster — One Bar" build by Gregor Sutterlin is real, but it lives on **ESO-Hub**, and it is **subclassed** — which this household doesn't do, because subclassing switches Class Mastery off entirely. So this sheet is an original **pure-class** adaptation, anchored on the U50 two-bar Magicka Necromancer solo build (which parses ~65.4k pure class) and cut down to five slots. Skills, morphs and skill lines are cross-checked against ESO-Hub and Alcast's U50 Solo MagCro; the bar is our call.
 **Playstyle:** She likes pets and staves, and this build is nothing but pets and staves. A skeleton and a ghost are always out; the ghost eats 10% of every hit and heals her. She makes corpses and blows them up with a staff. Between the ghost, Pale Order, and the Grave Robber heal, staying alive is nearly automatic.
 
+**Jump to:** [Skills](#skills-one-bar-lightning-or-ice-staff) · [How to play it](#how-to-play-it) · [Gear](#gear) · [Skill Line Passives](#skill-line-passives-buy-these-with-skill-points) · [Champion Points](#champion-points-spend-order-to-cp-1600) · [Notes](#notes) · [COMPANION](#companion)
+
 ---
 
 ## Skills — One Bar (Lightning or Ice Staff)

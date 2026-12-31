@@ -7,6 +7,8 @@
 
 > **Confidence key:** The Solo PvE section is fully verified against the current U50 Hyperioxes solo MagDK build (soloed vet HM Fang Lair / Scalecaller Peak). The Trials section is the same author's group "Breath DK" adapted — verify bars in-game. The PvP section is verified against Alcast's U50 Mag DK "Blaze" build — but PvP set metas rotate every season, so confirm the current pieces in-game before spending gold.
 
+**Jump to:** [Class Mastery (all modes)](#0-class-mastery-all-modes) · [SOLO PvE (delves, world bosses, vet dungeon soloing, arenas)](#1-solo-pve-delves-world-bosses-vet-dungeon-soloing-arenas) · [TRIALS & GROUP DUNGEONS](#2-trials-group-dungeons) · [PvP (Cyrodiil & Battlegrounds)](#3-pvp-cyrodiil-battlegrounds) · [Champion Points](#4-champion-points-spend-order-1200-1800) · [Skill line passives](#skill-line-passives) · [SHOPPING LIST (in priority order)](#5-shopping-list-in-priority-order) · [COMPANION](#companion)
+
 ---
 
 ## 0. Class Mastery (all modes)

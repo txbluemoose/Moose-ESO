@@ -8,6 +8,8 @@
 **Verified against:** Alcast's U50 bow Warden **"Racer"** (<https://alcasthq.com/eso-stamina-warden-bow-build-pve/>) — the pure-class bow reference — plus the household's [Stamina Warden — Bow](../full-builds/stamina-warden-bow.md) guide, which is the bow sibling of the melee dual-dagger [Stamina Warden](../full-builds/stamina-warden.md). ArzyeL's bow build uses *subclassing* — this one does **not**, so it stays pure class.
 **Playstyle:** Ranged. Cast five things on the back bar, swap to the bow, and mostly press two buttons. Bleeds and poisons do the work; Arctic Blast keeps her alive.
 
+**Jump to:** [The two bars](#the-two-bars) · [How to play it (a sweep, not a checklist)](#how-to-play-it-a-sweep-not-a-checklist) · [Gear](#gear) · [Skill line passives](#skill-line-passives-buy-these) · [Champion Points](#champion-points-spend-order-to-1600) · [Companion](#companion)
+
 ---
 
 ## The two bars

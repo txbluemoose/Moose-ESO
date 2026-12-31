@@ -8,6 +8,8 @@
 
 > **Confidence key:** ✅ verified vs a current U50 source · ⚠️ mechanic correct, exact morph/number to confirm on your bar. *In-game tooltips beat every guide on this page, including this one.*
 
+**Jump to:** [Class Mastery (pick 2 — stay pure class)](#0-class-mastery-pick-2-stay-pure-class) · [SOLO PvE](#1-solo-pve-skills) · [GEAR](#2-gear) · [GROUP CONTENT (dungeons/trials)](#3-group-content-dungeonstrials-adaptation-notes) · [PvP (Cyrodiil & Battlegrounds)](#4-pvp-cyrodiil-battlegrounds) · [Skill Line Passives](#skill-line-passives) · [Champion Points](#5-champion-points-spend-order-1200-1800) · [SHOPPING LIST](#6-shopping-list) · [COMPANION](#companion)
+
 ---
 
 ## 0. Class Mastery (pick 2 — stay pure class)

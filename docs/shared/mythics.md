@@ -2,6 +2,8 @@
 
 ### One mythic slot, thirty-plus candidates, and (for this house) one obvious answer
 
+**Jump to:** [How mythics work](#how-mythics-work) · [Leads](#leads-the-part-that-actually-gates-you) · [The three that matter in this house](#the-three-that-matter-in-this-house) · [Every mythic in the game](#every-mythic-in-the-game) · [Where the leads drop](#where-the-leads-drop) · [Worth chasing, in order](#worth-chasing-in-order)
+
 ---
 
 ## How mythics work

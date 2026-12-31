@@ -5,6 +5,8 @@ The dedicated **bow** setup for the Stam Warden — for when you want to fight a
 
 **Verified against:** Alcast's U50 bow Warden **"Racer"** (<https://alcasthq.com/eso-stamina-warden-bow-build-pve/>) — the pure-class bow reference — plus the household's [Melee Stamina Warden](stamina-warden.md) chassis for gear and CP. Note: ArzyeL's bow Warden *subclasses*, so it is **not** usable here; subclassing disables Class Mastery. Confirm skill morphs in-game.
 
+**Jump to:** [Class Mastery (pick 2 — stay pure class)](#class-mastery-pick-2-stay-pure-class) · [Skills](#skills) · [Rotation (priority sweep)](#rotation-priority-sweep) · [Gear](#gear) · [Champion Points](#champion-points) · [Companion](#companion)
+
 ## Class Mastery (pick 2 — stay pure class)
 
 Same as the melee Warden: **Wild Adaptation** (Wpn/Spell Dmg per status effect on the target) + **Glacial Obstinance** (or **Green-Keeper's Hide** for survivability). See the [Melee guide](stamina-warden.md) for the details.

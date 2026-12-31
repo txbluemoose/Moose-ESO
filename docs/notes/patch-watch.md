@@ -2,6 +2,8 @@
 
 What to re-verify when an update lands. ZOS renames and relocates skills during class refreshes, so a patch can silently invalidate half a guide.
 
+**Jump to:** [Patch timeline](#patch-timeline-what-landed-when) · [How to spot a stale source](#how-to-spot-a-stale-source) · [Update 52](#update-52-on-pts-live-19-january-2027) · [Known upcoming](#known-upcoming) · [Re-verify checklist after any update](#re-verify-checklist-after-any-update) · [Sources to check, in order](#sources-to-check-in-order) · [Log](#log)
+
 ## Patch timeline — what landed when
 
 You need this to judge a source. **Anything written before the relevant date is describing a different game**, and almost nothing on the web says so up front.

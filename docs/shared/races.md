@@ -7,6 +7,8 @@
 
 Two ways to read this page: **best race for a class** (you picked the build, which race fits) and **class for a race** (you already are a race, which builds suit it). Both are below, plus a full passive reference at the bottom.
 
+**Jump to:** [The short version](#the-short-version) · [Best race for each build (both players)](#best-race-for-each-build-both-players) · [Class for race (reverse lookup)](#class-for-race-reverse-lookup) · [Race passive reference (Update 50)](#race-passive-reference-update-50) · [Bottom line](#bottom-line)
+
 ---
 
 ## The short version

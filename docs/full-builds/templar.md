@@ -8,6 +8,8 @@
 
 > **Confidence key:** Skill and set names are verified against U50 ESO-Hub / UESP / Fextralife tooltips and the live Hyperioxes solo Templar pages (Aug 2026). The **Class Mastery** names are verified against the ESO-Hub / Alcast U50 Class Mastery lists. One scribed skill (**Warding Contingency**) is flagged inline to confirm its scripts in-game. PvP set metas rotate every season — confirm current pieces before spending gold. In-game tooltips override this file.
 
+**Jump to:** [Class Mastery (pick 2 — stay pure class)](#0-class-mastery-pick-2-stay-pure-class) · [SOLO PvE](#1-solo-pve-skills) · [GEAR](#2-gear) · [GROUP CONTENT](#3-group-content-adaptation-notes) · [PvP](#4-pvp) · [Champion Points](#5-champion-points-spend-order-1200-1800) · [Skill line passives](#skill-line-passives) · [SHOPPING LIST (in priority order)](#6-shopping-list-in-priority-order) · [COMPANION](#companion)
+
 ---
 
 ## 0. Class Mastery (pick 2 — stay pure class)

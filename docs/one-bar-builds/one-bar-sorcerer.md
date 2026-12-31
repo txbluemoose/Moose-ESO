@@ -5,6 +5,8 @@
 **Verified against:** Hyperioxes One-Bar Heavy Attack Sorcerer, **Update 50 — last changed 30th July 2026** — 112.6k DPS in the practical setup, works in normal/vet dungeons, trials, and hard modes. *(The live page also quotes a higher **121.8k**; that figure is the No-Oakensoul / Rakkhat's variant, not the Oakensoul setup we run here. Our 112.6k isn't out of date — it's the number for this build.)*
 **Playstyle:** Hold down heavy attack with a lightning staff (it splashes to everything nearby), let the pets fight, press one button between heavy attacks. Heavy attacks refund resources, so sustain literally cannot fail.
 
+**Jump to:** [Skills](#skills-one-bar-lightning-staff) · [Gear](#gear) · [Skill Line Passives](#skill-line-passives-buy-these-with-skill-points) · [Champion Points](#champion-points-spend-order-to-cp-1600) · [Notes](#notes) · [COMPANION](#companion)
+
 ---
 
 ## Skills — One Bar (Lightning Staff)

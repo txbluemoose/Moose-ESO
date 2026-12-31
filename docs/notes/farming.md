@@ -2,6 +2,8 @@
 
 Non-combat loadout notes. Combat build barely matters here; CP and passives do the work.
 
+**Jump to:** [Green CP (the whole build)](#green-cp-the-whole-build) · [Passives to buy](#passives-to-buy) · [Gear](#gear) · [Companions by farming type](#companions-by-farming-type) · [Addons (PC only)](#addons-pc-only) · [Route tips](#route-tips)
+
 ## Green CP (the whole build)
 
 **Slot:** Treasure Hunter • Master Gatherer • Steed's Blessing • Plentiful Harvest

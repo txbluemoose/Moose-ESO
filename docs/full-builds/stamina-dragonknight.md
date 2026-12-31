@@ -11,6 +11,8 @@
 !!! warning "Rebuilt after the U49 Dragonknight rework — re-check the bar in-game"
     This guide was originally written with **pre-rework skill names** (Venomous Claw, Noxious Breath, Stone Giant, Coagulating Blood). Update 49 renamed them to **Searing Claw**, **Disintegrating Dragonfire** (which also moved to *Draconic Power*), **Magma Fist** (base: Superheated Ward) and **Blood of the Elder Dragon**, and converted the Dragonknight's Poison damage to **Flame**. The names below are corrected and verified against the U49 patch notes, but the rework also changed *mechanics* — notably **Molten Whip is now a spender**, not a spammable (each non-Whip DK cast builds a Seething Fury stack). Treat the bar order and rotation here as directional and confirm against the live [Hyperioxes U50 Stamina Dragonknight build](https://hyperioxes.com/eso/solo/stamina-dragonknight-build) before a hard clear.
 
+**Jump to:** [Class Mastery (pick 2 — stay pure class)](#0-class-mastery-pick-2-stay-pure-class) · [SOLO PvE](#1-solo-pve-skills) · [GEAR](#2-gear) · [GROUP CONTENT](#3-group-content-adaptation-notes) · [PvP (Cyrodiil & Battlegrounds)](#4-pvp-cyrodiil-battlegrounds) · [Champion Points](#5-champion-points-spend-order-1200-1800) · [SHOPPING LIST (in priority order)](#6-shopping-list-in-priority-order) · [COMPANION](#companion)
+
 ---
 
 ## 0. Class Mastery (pick 2 — stay pure class)

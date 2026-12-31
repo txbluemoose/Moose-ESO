@@ -5,6 +5,8 @@
 **Verified against:** the U50 Hyperioxes Magicka Nightblade solo builds (Swallow Soul is a ranged heal-spammable that soloes vet HM content). One-bar layout adapted to her constraints — verify renamed skills in-game.
 **Playstyle:** One bar, no bar swapping, no rotation to memorize. Stay at range with a staff, cloak, debuff, then spam Swallow Soul — it heals her for 33% of the damage it inflicts, every 2 seconds for 10 seconds. The healing *is* the damage. She barely has to think about staying alive.
 
+**Jump to:** [Skills](#skills-one-bar-inferno-staff) · [How to play it](#how-to-play-it) · [Gear](#gear) · [Skill Line Passives](#skill-line-passives-buy-these-with-skill-points) · [Champion Points](#champion-points-spend-order-to-cp-1600) · [Notes](#notes) · [COMPANION](#companion)
+
 ---
 
 ## Skills — One Bar (Inferno Staff)

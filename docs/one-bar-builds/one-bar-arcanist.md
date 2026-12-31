@@ -5,6 +5,8 @@
 **Verified against:** Hyperioxes One-Bar Stamina Arcanist Solo Build — the source claims it handles **every Veteran dungeon that doesn't require multiple people, and most Hard Modes**, without naming specific clears. It was written for **U44**: the **bar composition is unchanged**, but the **numbers are not** — since U44, **Fatecarver was nerfed ~7%**, **Cephaliarch's Flail's execute was nerfed**, subclassing arrived (U46), and U50 added **Class Mastery** and cut **The Languid Eye's max stacks from 20 to 12**. Treat the five skills as current and the damage expectations as optimistic; cross-check the U50 Stamina Arcanist page before pushing vet HM content
 **Playstyle:** Build 3 Crux with Flail, spend them on a giant beam that shields her while she channels it. That's the whole game. Between Flail's heal-on-hit and Fatecarver's shield, staying alive is nearly automatic.
 
+**Jump to:** [Skills](#skills-one-bar-daggers-or-bow) · [Gear](#gear) · [Skill Line Passives](#skill-line-passives-buy-these-with-skill-points) · [Champion Points](#champion-points-spend-order-to-cp-1600) · [Notes](#notes) · [COMPANION](#companion)
+
 ---
 
 ## Skills — One Bar (Daggers or Bow)

@@ -5,6 +5,8 @@
 **Verified against:** the U50 Hyperioxes / ArzyeL / Alcast Stamina Nightblade bow builds (spectral bow + Poison Injection + Killer's Blade + Siphoning Attacks soloes vet content). One-bar layout adapted to her constraints — verify renamed skills in-game.
 **Playstyle:** One bar, no bar swapping, no rotation to memorize. **She stays at range with a bow** — no melee. Poison the target, drop a rain of arrows, weave the spectral bow, and let the heals fall out of it. This is the **Stamina/Bow** sibling of her Magicka staff one-bar → [One-Bar Nightblade (Magicka)](one-bar-nightblade.md).
 
+**Jump to:** [Skills](#skills-one-bar-bow) · [How to play it](#how-to-play-it) · [Gear](#gear) · [Skill Line Passives](#skill-line-passives-buy-these-with-skill-points) · [Champion Points](#champion-points-spend-order-to-cp-1600) · [Notes](#notes) · [COMPANION](#companion)
+
 ---
 
 ## Skills — One Bar (Bow)

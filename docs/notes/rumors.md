@@ -7,6 +7,8 @@
 !!! tip "Why you're probably here: the Gem of Deception"
     Rumors are one of the four [Prowler's Talisman](../shared/mythics.md#prowlers-talisman-yours-but-not-for-combat) gem sources. **No source names which Rumor drops it**, so there's no reason to assume you need the hard ones — **the ten Whispers are the easiest tier and they count as Rumors like anything else.** Start there, not with the Vault Conspiracies, unless you want the Timeward Seals anyway.
 
+**Jump to:** [Three things the mechanics do that quests don't](#three-things-the-mechanics-do-that-quests-dont) · [The Season One roster](#the-season-one-roster) · [The system](#the-system)
+
 ---
 
 ## Three things the mechanics do that quests don't

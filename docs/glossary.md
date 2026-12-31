@@ -2,6 +2,8 @@
 
 Plain-language definitions for the shorthand used across these guides. Terms in the guides show a definition on hover/tap where they appear — this page is the full list. **In-game tooltips always win; these are quick reminders.**
 
+**Jump to:** [Buffs & debuffs](#buffs-debuffs) · [Gear traits & enchants](#gear-traits-enchants) · [Content & acronyms](#content-acronyms) · [Mechanics & systems](#mechanics-systems)
+
 ## Buffs & debuffs
 
 A *buff* helps you; a *debuff* weakens an enemy. "Major" is the strong version, "Minor" the weaker one — they don't stack with each other.

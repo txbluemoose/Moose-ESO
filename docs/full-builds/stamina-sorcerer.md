@@ -9,6 +9,8 @@
 
 **Weapon note:** this is the **melee** Stam Sorc — dual daggers, medium armor, up close, the household default. It shares its whole skeleton (Hurricane / Critical Surge / Bound Armaments / Greater Storm Atronach) with your [Magicka Sorcerer](magicka-sorcerer.md) — same class, stamina stat. If you want the *magicka* flavor of this class instead, that guide is the sibling.
 
+**Jump to:** [Class Mastery (pick 2 — stay pure class)](#0-class-mastery-pick-2-stay-pure-class) · [SOLO PvE](#1-solo-pve-skills) · [GEAR](#2-gear) · [GROUP CONTENT](#3-group-content-adaptation-notes) · [PvP (Cyrodiil & Battlegrounds)](#4-pvp-cyrodiil-battlegrounds) · [Champion Points](#5-champion-points-spend-order-1200-1800) · [SHOPPING LIST](#6-shopping-list) · [COMPANION](#companion)
+
 ---
 
 ## 0. Class Mastery (pick 2 — stay pure class)

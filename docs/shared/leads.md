@@ -13,6 +13,8 @@
 
 **Before you farm anything, read [the four ways to waste a session](mythics.md#leads-the-part-that-actually-gates-you)** — above all that **you can't hold two copies of the same lead**, so a node you already hold the lead for pays nothing.
 
+**Jump to:** [The zones worth a detour](#the-zones-worth-a-detour) · [Every zone, A–Z](#every-zone-az) · [Non-mythic antiquities](#non-mythic-antiquities-the-other-95-of-leads)
+
 ---
 
 ## The zones worth a detour

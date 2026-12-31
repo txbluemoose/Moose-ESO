@@ -7,6 +7,8 @@
 
 > **Which Arcanist one-bar should she run?** Whichever weapon she likes. **This one = lightning staff, ranged.** The [other = dual daggers, melee](one-bar-arcanist.md). They play *identically* — same five buttons, same Crux loop — so it's purely a "staff or daggers" preference. She likes staves, so this is probably the one.
 
+**Jump to:** [Skills](#skills-one-bar-lightning-staff) · [How to play it](#how-to-play-it) · [Gear](#gear) · [Skill Line Passives](#skill-line-passives-buy-these-with-skill-points) · [Champion Points](#champion-points-spend-order-to-cp-1600) · [Notes](#notes) · [COMPANION](#companion)
+
 ---
 
 ## Skills — One Bar (Lightning Staff)

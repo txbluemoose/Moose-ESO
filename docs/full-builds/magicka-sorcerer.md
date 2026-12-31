@@ -6,6 +6,8 @@
 **Philosophy:** A self-healing lightning engine. Critical Surge heals you every second you crit, Conservation of Energy makes Blood Magic proc every second, and Pale Order stacks on top of everything. Staying alive is rarely something you think about — Static Reverberation just melts things once they drop below half health.
 **Weapon note:** this is the **melee** Mag Sorc — dual daggers front, **ice staff** back, up close. Prefer to stay at range? The **ranged (two staves)** variant is only −1.2% behind → [Magicka Sorcerer — Ranged](magicka-sorcerer-ranged.md).
 
+**Jump to:** [Class Mastery (pick 2 — stay pure class)](#0-class-mastery-pick-2-stay-pure-class) · [SOLO PvE](#1-solo-pve-skills) · [GEAR](#2-gear) · [GROUP CONTENT](#3-group-content-adaptation-notes) · [PvP (Cyrodiil & Battlegrounds)](#4-pvp-cyrodiil-battlegrounds) · [Champion Points](#5-champion-points-spend-order-1200-1800) · [SHOPPING LIST](#6-shopping-list) · [COMPANION](#companion)
+
 ---
 
 ## 0. Class Mastery (pick 2 — stay pure class)

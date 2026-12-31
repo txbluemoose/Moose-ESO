@@ -4,6 +4,8 @@
 
 **He has scribing** (Gold Road) and runs a scribed skill on most bars. **She does not scribe at all** — that's a hard constraint, not a preference. Never put a grimoire on one of her sheets without a non-scribed alternative called out inline on the same line.
 
+**Jump to:** [How a scribed skill is built](#how-a-scribed-skill-is-built) · [Grimoire → skill line](#grimoire-skill-line) · [Picking the affix](#picking-the-affix-three-traps) · [The affix picker](#the-affix-picker) · [Class Flourish](#class-flourish-the-signature-script-worth-chasing) · [What this household runs](#what-this-household-runs)
+
 ---
 
 ## How a scribed skill is built

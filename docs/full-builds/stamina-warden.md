@@ -6,6 +6,8 @@
 **Philosophy:** Status-effect engine. Everything you cast procs Burning/Chilled/Concussed/Poisoned, and your Class Masteries convert those procs into raw damage and healing. Bull Netch constantly purges debuffs off you — some fights get dramatically easier just from that.
 **Weapon note:** this is the **melee** Stam Warden — dual daggers, up close. Want to fight at range with real bow skills instead? That's a dedicated guide → [Stamina Warden — Bow](stamina-warden-bow.md).
 
+**Jump to:** [Class Mastery (pick 2 — stay pure class)](#0-class-mastery-pick-2-stay-pure-class) · [SOLO PvE](#1-solo-pve-skills) · [GEAR](#2-gear) · [GROUP CONTENT (dungeons/trials)](#3-group-content-dungeonstrials-adaptation-notes) · [PvP (Cyrodiil & Battlegrounds)](#4-pvp-cyrodiil-battlegrounds) · [Skill line passives](#skill-line-passives-buy-these-with-skill-points) · [Champion Points](#5-champion-points-spend-order-1200-1800) · [SHOPPING LIST](#6-shopping-list) · [COMPANION](#companion)
+
 ---
 
 ## 0. Class Mastery (pick 2 — stay pure class)

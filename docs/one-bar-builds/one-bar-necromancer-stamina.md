@@ -5,6 +5,8 @@
 **Verified against:** **no published one-bar Stamina Necromancer exists** — this is our adaptation of the U50 Hyperioxes / Alcast **two-bar** Solo Stamina Necromancer, cut to one bar, with skills and morphs cross-checked against ESO-Hub. Be clear about one more thing: **the bow is our choice, not the source's.** That build runs **dual wield front and an inferno staff back**, and neither weapon is on this sheet — the bow is here because she prefers to fight at range, which is a household decision, not a sourced one. It is the **stamina / bow** sibling of her [Magicka Necromancer cheat sheet](one-bar-necromancer.md) — same corpse-and-ghost idea, played with a bow at range instead of a staff.
 **Playstyle:** She likes pets and prefers to stay at range, so this build keeps her at the back of the room while the Necromancer does the fighting for her. A skeleton, a skeletal archer, and a ghost are always out; the ghost eats 10% of every hit and heals her; she plinks with a bow and blows up corpses. Between the ghost and Pale Order, staying alive is nearly automatic — and nothing on the bar is melee.
 
+**Jump to:** [Skills](#skills-one-bar-bow) · [How to play it](#how-to-play-it) · [Gear](#gear) · [Skill Line Passives](#skill-line-passives-buy-these-with-skill-points) · [Champion Points](#champion-points-spend-order-to-cp-1600) · [Notes](#notes) · [COMPANION](#companion)
+
 ---
 
 ## Skills — One Bar (Bow)

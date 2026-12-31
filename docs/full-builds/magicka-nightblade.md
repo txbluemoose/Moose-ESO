@@ -8,6 +8,8 @@
 
 > **Confidence key:** The Solo PvE section is built on the verified U50 Hyperioxes Solo Magicka Nightblade build (Concealed Weapon spammable, Swallow Soul heal-spammable, An Eye for Exploitation mastery, Soul Harvest ult). Morphs and skill lines are cross-checked against ESO-Hub / UESP / Fextralife U50. Class Mastery names are verified against ESO-Hub / Alcast U50 lists. The Group section is a self-sufficiency-off adaptation — point to the live group build before raiding. The PvP section is directional (Alcast framework) — PvP set metas rotate every season, so confirm current pieces in-game before spending gold. **In-game tooltips beat this guide** — ZOS renames Nightblade abilities every refresh; trust your bar.
 
+**Jump to:** [Class Mastery (pick 2 — stay pure class)](#0-class-mastery-pick-2-stay-pure-class) · [SOLO PvE](#1-solo-pve-skills) · [GEAR](#2-gear-solo) · [GROUP CONTENT](#3-group-content-adaptation-notes) · [PvP (Cyrodiil & Battlegrounds)](#4-pvp-cyrodiil-battlegrounds-directional) · [Skill Line Passives](#skill-line-passives) · [Champion Points](#5-champion-points-spend-order-1200-1800) · [SHOPPING LIST (in priority order)](#6-shopping-list-in-priority-order) · [COMPANION](#companion)
+
 ---
 
 ## 0. Class Mastery (pick 2 — stay pure class)

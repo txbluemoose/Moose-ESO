@@ -4,6 +4,8 @@
 
 This page answers one recurring question: **is the mythic (Ring of the Pale Order) better than a 2-piece monster set?** Short answer: **solo, the mythic wins by a mile. In a group, the 2-piece monster set wins.** The reasoning is below, along with the slot math that forces the choice in the first place.
 
+**Jump to:** [The 12 slots](#the-12-slots) · [The verdict](#the-verdict) · [The lone monster helm is a pure stat pick](#the-lone-monster-helm-is-a-pure-stat-pick) · [Reading your penetration (the number that decides the helm)](#reading-your-penetration-the-number-that-decides-the-helm) · [The Warrior is now an option on magicka builds (U51)](#the-warrior-is-now-an-option-on-magicka-builds-u51) · [If you ever drop Pale Order](#if-you-ever-drop-pale-order)
+
 ---
 
 ## The 12 slots

@@ -8,6 +8,8 @@
 
 Werewolf isn't a class — it's a transformation you slot on your existing character. Build normally, put the Werewolf Transformation ultimate on a bar, and press it to become a fast, self-healing melee beast with its own skill bar. This is the **damage** setup. For the easy/tanky version, see the [one-bar Werewolf cheat sheet](../one-bar-builds/werewolf.md).
 
+**Jump to:** [Morph: Werewolf Berserker](#morph-werewolf-berserker) · [The werewolf form bar](#the-werewolf-form-bar) · [Staying a werewolf](#staying-a-werewolf-its-an-ultimate-cost-now-not-a-timer) · [Passives](#passives-buy-all-of-them) · [Gear](#gear) · [Champion Points](#champion-points-spend-order-1200-1800) · [How to play](#how-to-play) · [Turning each other into werewolves](#turning-each-other-into-werewolves) · [Companion](#companion)
+
 ## Morph: Werewolf Berserker
 
 Both morphs are of **Werewolf Transformation** (*World → Werewolf*). You take **Werewolf Berserker**:
