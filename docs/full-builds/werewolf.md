@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Werewolf Master Guide — Update 51
 ### Werewolf Berserker — Solo & Group DPS
 

@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # One-Bar Stamina Dragonknight Cheat Sheet
 ### The "Burn Everything From Range" Build — Bow, One Bar
 

@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Glossary
 
 Plain-language definitions for the shorthand used across these guides. Terms in the guides show a definition on hover/tap where they appear — this page is the full list. **In-game tooltips always win; these are quick reminders.**

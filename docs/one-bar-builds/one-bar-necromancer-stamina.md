@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # One-Bar Stamina Necromancer Cheat Sheet
 ### The "Pets at Range" Build — One Bar, Bow, Five Buttons
 

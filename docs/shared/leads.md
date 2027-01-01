@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Leads — where to find them
 
 ### Every **mythic** lead by zone, plus what the other ~95% of antiquities are for

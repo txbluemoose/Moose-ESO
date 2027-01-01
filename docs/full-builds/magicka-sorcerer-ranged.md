@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Magicka Sorcerer — Ranged (Two Staves)
 ### The ranged variant — double lightning staves
 

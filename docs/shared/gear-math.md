@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Gear Slot Math — Mythic vs Monster Set
 
 ### Why every build here wears exactly one monster piece, and when that's wrong

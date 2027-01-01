@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Pure Magicka Sorcerer Master Guide — Update 50
 ### Solo PvE • Group Content • PvP • CP Roadmap (1200 → 1800)
 

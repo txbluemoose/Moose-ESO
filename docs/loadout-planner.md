@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Loadout Planner
 
 Pick a character, pick a build, say whether you're running a companion — then record what you're **actually** wearing and this works out what's still missing to finish each set.

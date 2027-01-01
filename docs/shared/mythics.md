@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Mythic Items — What's Worth Digging Up
 
 ### One mythic slot, thirty-plus candidates, and (for this house) one obvious answer

@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Scribing — grimoires, scripts, and how to pick an affix
 
 ### Shared reference. One of us scribes; one of us doesn't.

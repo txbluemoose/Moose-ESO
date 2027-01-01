@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Pure Dragonknight Master Guide — Update 50
 ### Solo PvE • Trials • PvP • CP Roadmap (1200 → 1800)
 

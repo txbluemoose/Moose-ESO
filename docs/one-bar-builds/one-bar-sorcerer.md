@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # One-Bar Pet Sorcerer Cheat Sheet
 ### Lightning Staff + Pets + Heavy Attacks — The Easiest Strong Build in ESO
 

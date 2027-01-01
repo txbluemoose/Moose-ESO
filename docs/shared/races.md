@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Race & Class — Best Pairings
 
 ### The smallest dial in any build — read the caveat first

@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Dynamic Encounters
 
 ### Three overland events, and the one you need for the Talisman

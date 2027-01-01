@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Thieving & Heists — the dedicated loadout
 ### For the husband. Nothing on this page helps you fight anything.
 

@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Werewolf Cheat Sheet
 ### Pack Leader — the wolves fight for her, she stays alive
 

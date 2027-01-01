@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # One-Bar Stamina Nightblade Cheat Sheet
 ### The "Bow From The Back" Build — One Bar, Five Buttons, Stay At Range
 

@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # One-Bar Magicka Warden Cheat Sheet
 ### The "Frost and Forget" Build — Ice Staff, One Bar
 

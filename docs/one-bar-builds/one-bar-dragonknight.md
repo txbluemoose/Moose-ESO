@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # One-Bar Dragonknight Cheat Sheet — Update 50
 ### The "Breathe Fire, Don't Die" Duo Build
 

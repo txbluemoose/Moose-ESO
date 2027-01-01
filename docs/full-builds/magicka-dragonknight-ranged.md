@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Magicka Dragonknight — Ranged (Two Staves)
 ### The ranged variant of the Mag DK — two inferno staves
 

@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # One-Bar Necromancer Cheat Sheet
 ### The "Raise a Ghost, Blow Up a Corpse" Build — One Bar, Five Buttons
 

@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # One-Bar Arcanist Cheat Sheet
 ### The "Beam Everything" Build — One Bar, Five Buttons
 

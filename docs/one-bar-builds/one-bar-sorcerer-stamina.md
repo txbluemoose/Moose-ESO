@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # One-Bar Stamina Sorcerer Cheat Sheet
 ### The "Rain Arrows and Heal Off Crits" Build — Bow, One Bar
 

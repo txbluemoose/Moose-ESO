@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # One-Bar Stamina Templar Cheat Sheet
 ### The "Jab and Stand in the Circle" Build — One Bar, Melee but Self-Healing, No Scribing
 

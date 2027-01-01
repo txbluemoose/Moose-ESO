@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Rumors
 
 ### Tamriel's detective quests — no markers, no objectives, and half your Nowhere Keys

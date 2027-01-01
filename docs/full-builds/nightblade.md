@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Pure Nightblade Master Guide — Update 50
 ### Solo PvE • Group Content • PvP • CP Roadmap (1200 → 1800)
 

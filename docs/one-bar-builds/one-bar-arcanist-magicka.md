@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # One-Bar Magicka Arcanist Cheat Sheet
 ### The "Beam Everything" Build — Staff Version, One Bar
 

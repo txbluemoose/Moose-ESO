@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # ESO Build Guides
 
 Living build guides for two playstyles in **The Elder Scrolls Online** — currently **Update 50**.

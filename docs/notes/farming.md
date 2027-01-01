@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Farming — Gathering, Chests, Troves, Surveys
 
 Non-combat loadout notes. Combat build barely matters here; CP and passives do the work.

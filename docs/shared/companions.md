@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # ESO Companion Reference — All Eight
 ### Shared reference for every character in the household
 

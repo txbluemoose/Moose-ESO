@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # One-Bar Nightblade Cheat Sheet
 ### The "Swallow Soul Forever" Build — One Bar, Five Buttons, Heals Baked In
 

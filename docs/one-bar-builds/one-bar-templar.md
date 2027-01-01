@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # One-Bar Templar Cheat Sheet
 ### The "Jabs Heals You" Build — One Bar, Five Buttons, No Scribing
 

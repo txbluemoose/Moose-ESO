@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Stamina Warden — Bow
 ### Ranged bow build — bleeds and poisons from a distance
 

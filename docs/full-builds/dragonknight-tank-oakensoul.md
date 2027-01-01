@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Dragonknight Hybrid Tank — "Accolade" (One Bar, Oakensoul)
 ### The tank that plays the rest of the game — solo world bosses, vet solo arenas, and a soloed normal trial
 

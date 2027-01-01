@@ -1,3 +1,9 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
 # Bow Warden Cheat Sheet — Two-Bar
 ### Bow front, Ice staff back — easy bars, don't die
 
